@@ -6,5 +6,7 @@
   "source_repository": "private",
   "published_by": "GitHub Pages",
   "browser_calculations": true,
-  "release": "browser-calculations-v1"
+  "release": "protected-server-entry-v1",
+  "protected_server_url": "https://delete-approx-edwards-legend.trycloudflare.com",
+  "server_requires_pc": true
 }
