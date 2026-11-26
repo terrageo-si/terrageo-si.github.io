@@ -4,5 +4,7 @@
   "cloud_storage": false,
   "paid_llm": false,
   "source_repository": "private",
-  "published_by": "GitHub Pages"
+  "published_by": "GitHub Pages",
+  "browser_calculations": true,
+  "release": "browser-calculations-v1"
 }
