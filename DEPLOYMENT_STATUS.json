@@ -1,0 +1,8 @@
+{
+  "mode": "static-demo",
+  "backend": false,
+  "cloud_storage": false,
+  "paid_llm": false,
+  "source_repository": "private",
+  "published_by": "GitHub Pages"
+}

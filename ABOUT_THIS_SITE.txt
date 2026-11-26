@@ -1,0 +1,1 @@
+TERRA static demonstration. This public repository contains browser-ready files only. The Python AI backend, private source repository, datasets and model weights are not hosted here. Server AI forecasts and cloud saving are unavailable on this site.
